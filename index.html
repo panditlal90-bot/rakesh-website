@@ -1,0 +1,174 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Rakesh Yadav - Computer Repair & CCTV</title>
+
+<style>
+body {
+    margin: 0;
+    font-family: Arial;
+    background: #0a0f1c;
+    color: white;
+}
+
+header {
+    background: linear-gradient(90deg,#0a0f1c,#1e3c72);
+    padding: 20px;
+    text-align: center;
+}
+
+header h1 { margin: 0; }
+header p { color: #00bfff; }
+
+.container { padding: 20px; }
+
+h2 {
+    color: #00bfff;
+    border-bottom: 2px solid #00bfff;
+    padding-bottom: 5px;
+}
+
+.services li { margin: 10px 0; }
+
+.card {
+    background: #111827;
+    padding: 15px;
+    border-radius: 10px;
+    margin-top: 20px;
+}
+
+input, textarea, select {
+    width: 100%;
+    padding: 10px;
+    margin: 8px 0;
+    border-radius: 5px;
+    border: none;
+}
+
+button {
+    background: #00bfff;
+    color: black;
+    padding: 10px;
+    border: none;
+    width: 100%;
+    cursor: pointer;
+    font-weight: bold;
+}
+
+.btns {
+    display: flex;
+    gap: 10px;
+}
+
+.call-btn {
+    background: green;
+    color: white;
+}
+
+.whatsapp-btn {
+    background: #25D366;
+    color: white;
+}
+
+iframe {
+    width: 100%;
+    height: 200px;
+    border: none;
+    border-radius: 10px;
+}
+
+footer {
+    text-align: center;
+    padding: 10px;
+    background: black;
+    color: gray;
+}
+</style>
+</head>
+
+<body>
+
+<header>
+    <h1>Rakesh Yadav</h1>
+    <p>Computer Repair Center & CCTV Camera</p>
+</header>
+
+<div class="container">
+
+<h2>Our Services</h2>
+<ul class="services">
+    <li>Computer Repair (New & Old)</li>
+    <li>CCTV Camera Installation</li>
+    <li>Networking & WiFi Setup</li>
+    <li>Troubleshooting & AMC</li>
+</ul>
+
+<div class="card">
+<h2>Quick Contact</h2>
+
+<div class="btns">
+<a href="tel:7521081797"><button class="call-btn">📞 Call Now</button></a>
+<a href="https://wa.me/917521081797"><button class="whatsapp-btn">💬 WhatsApp</button></a>
+</div>
+
+</div>
+
+<div class="card">
+<h2>Customer Form</h2>
+
+<form onsubmit="sendToWhatsApp(event)">
+<input type="text" id="name" placeholder="Your Name" required>
+<input type="tel" id="phone" placeholder="Mobile Number" required>
+
+<select id="service">
+<option>Computer Repair</option>
+<option>CCTV Installation</option>
+<option>Networking</option>
+<option>Other</option>
+</select>
+
+<textarea id="message" placeholder="Problem Details"></textarea>
+
+<button type="submit">Submit</button>
+</form>
+</div>
+
+<div class="card">
+<h2>Our Location</h2>
+<iframe src="https://maps.google.com/maps?q=Gujarat&t=&z=13&ie=UTF8&iwloc=&output=embed"></iframe>
+</div>
+
+<div class="card">
+<h2>Contact Info</h2>
+<p>📞 7521081797</p>
+<p>📧 panditlal90@gmail.com</p>
+<p>📍 Ram Nagar Chhiri Gunjan, Gujarat</p>
+</div>
+
+</div>
+
+<footer>
+<p>© 2026 Rakesh Yadav | All Rights Reserved</p>
+</footer>
+
+<script>
+function sendToWhatsApp(e){
+e.preventDefault();
+
+let name = document.getElementById("name").value;
+let phone = document.getElementById("phone").value;
+let service = document.getElementById("service").value;
+let message = document.getElementById("message").value;
+
+let text = "New Customer:%0AName: "+name+"%0APhone: "+phone+"%0AService: "+service+"%0AMessage: "+message;
+
+let url = "https://wa.me/917521081797?text=" + text;
+
+window.open(url,"_blank");
+}
+</script>
+
+</body>
+</html>
